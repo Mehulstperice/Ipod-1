@@ -1,0 +1,105 @@
+
+body {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ipod-body {
+  width: 300px;
+  height: 500px;
+  border-radius: 30px;
+  background: linear-gradient(to bottom, #ccc, #eee);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ipod-screen {
+  width: 100%;
+  height: 55%;
+  border: 2px solid #000;
+  border-radius: 10px;
+  background-color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+#side-menu {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+}
+
+#side-menu td {
+  padding: 6px;
+  font-size: 16px;
+}
+
+#side-menu .active {
+  background-color: #007aff;
+  color: white;
+  font-weight: bold;
+}
+
+.wheel {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+.center-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 60px;
+  background-color: black;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.menu-button {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.left-button, .right-button, .bottom-button {
+  position: absolute;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.left-button {
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.right-button {
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.bottom-button {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
